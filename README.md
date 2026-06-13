@@ -23,11 +23,6 @@ gcc vector.o main.o -o vector_demo
 ./vector_demo
 ```
 
-### With Make
-```bash
-make
-```
-
 ## API Overview
 
 ### Creation and Destruction
@@ -336,9 +331,6 @@ Vector cloned = vector_clone(original, copy_custom_struct);
 - `vector.c` - Implementation
 - `main.c` - Example usage and tests
 
-## License
-
-[Specify your license here]
 
 ## Contributing
 
